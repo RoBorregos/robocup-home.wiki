@@ -16,7 +16,7 @@ There is a transition from the ROS package `audio_commons`.
 
 ## Working On
 There is work happening in the complete implemetation of the stack in ROS.
-Also, there is work to train the models used to make the speech recognition. This is trying to fine-tunning the models with a very specific phrases specifically of the competition. For this, some internal dataset have been created and tools like [kenlm](https://github.com/kpu/kenlm) are being used.
+Also, there is work to train the models used to make the speech recognition. This is trying to fine-tunning the models with a very specific phrases specifically of the competition. For this, some internal dataset using a [website](https://bit.ly/home-dataset) has been created and tools like [kenlm](https://github.com/kpu/kenlm) are being used.
 
 ## Installation Requirements
 **RNNoise** The version that is being used is [here](https://github.com/xiph/rnnoise/). It is automatically downloaded, build, and added to the code by cmake. 
