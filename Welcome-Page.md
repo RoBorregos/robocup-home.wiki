@@ -1,0 +1,12 @@
+# RoBorregos @Home
+Welcome to the RoBorregos' Robocup@Home wiki! This is the repository of the RoBorregos Robotics Team for the competition [@Home](https://athome.robocup.org/) of the [RoboCup](https://www.robocup.org/).
+
+## Installation Requirements
+All the development is done for Ubuntu Linux 18 using the [ROS](https://www.ros.org/) platform in the Melodic version in an amd64 computer.
+* [Speech requirements](https://github.com/RoBorregos/Robocup-Home/wiki/Speech#installation-requirements)
+
+## Other Topics
+* [Speech](https://github.com/RoBorregos/Robocup-Home/wiki/Speech)
+
+## Follow us
+[Facebook](https://www.facebook.com/RoBorregos/)
