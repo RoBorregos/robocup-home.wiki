@@ -19,3 +19,6 @@
 * scipy, resampy, SoundFile, python_speech_features
 * swig_decoders (A library built by DeepSpeech when installing it; remember to clean the directory after finishing installing it)
 * tensorflow==1.12 (not required, but to note that all this breaks later TF versions)
+
+## Models and Data
+For the TTS by DeepSpeech2, there are two models needed: the speech model and the language model; also some warm up data is needed. The two models can be downloaded from the [fork's releases](https://github.com/diegocardozo97/DeepSpeech/releases) and should be put inside DeepSpeech/models folder. The instructions for how to download the warm up data and where to put it and the models, can be found in [ros_server.py](https://github.com/RoBorregos/Robocup-Home/blob/develop/catkin_home/src/action_selectors/scripts/DeepSpeech/deploy/ros_server.py)
