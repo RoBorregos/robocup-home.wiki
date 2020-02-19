@@ -19,24 +19,7 @@ There is work to have an offline text-to-speech engine and the option to call an
 Also, there is work to train the models used to make the speech recognition. This is trying to fine-tunning the models with a very specific phrases specifically of the competition. For this, some internal dataset using a [website](https://bit.ly/home-dataset) has been created and tools like [kenlm](https://github.com/kpu/kenlm) are being used.
 
 ## Installation Requirements
-**General**
-* [audio_common](http://wiki.ros.org/audio_common/Tutorials/Streaming%20audio) (ROS)
-* portaudio19-dev
-* pyaudio, pynput
 
-**RNNoise** The version that is being used is [here](https://github.com/xiph/rnnoise/). It is automatically downloaded, built, and added to the code by cmake. 
-* Linux
-* autoconfig
-* ar
-* make
-
-**DeepSpeech2** The one used is the implementation in PaddlePaddle by Baidu. It is a specific forked version [here](https://github.com/diegocardozo97/DeepSpeech) that was copied into the repository. Also, because some problems, there is a specific version needed of PaddlePaddle and no later version of TensorFlow can be there. An example of installing the dependencies is [here](https://colab.research.google.com/drive/1nuATXsoNIFRD6F8Z0NtES3GszNIMvCQR).
-* python2
-* paddlepaddle==1.2.1
-* pkg-config, libflac-dev, libogg-dev, libvorbis-dev, libboost-dev, swig
-* scipy, resampy, SoundFile, python_speech_features
-* swig_decoders (A library built by DeepSpeech when installing it; remember to clean the directory after finishing installing it)
-* tensorflow==1.12 (not required, but to note that all this breaks later TF versions)
 
 ## More Documents
 Comming soon.
