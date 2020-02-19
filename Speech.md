@@ -15,14 +15,16 @@ The speech to text consists in 3 components that each is a ROS nodes with topics
 There is a transition from the ROS package `audio_commons`.
 
 ## Working On
-There is work happening in the complete implemetation of the stack in ROS.
+There is work to have an offline text-to-speech engine and the option to call an online one.
 Also, there is work to train the models used to make the speech recognition. This is trying to fine-tunning the models with a very specific phrases specifically of the competition. For this, some internal dataset using a [website](https://bit.ly/home-dataset) has been created and tools like [kenlm](https://github.com/kpu/kenlm) are being used.
 
 ## Installation Requirements
 **General**
 * [audio_common](http://wiki.ros.org/audio_common/Tutorials/Streaming%20audio) (ROS)
+* portaudio19-dev
+* pyaudio, pynput
 
-**RNNoise** The version that is being used is [here](https://github.com/xiph/rnnoise/). It is automatically downloaded, build, and added to the code by cmake. 
+**RNNoise** The version that is being used is [here](https://github.com/xiph/rnnoise/). It is automatically downloaded, built, and added to the code by cmake. 
 * Linux
 * autoconfig
 * ar
@@ -33,8 +35,7 @@ Also, there is work to train the models used to make the speech recognition. Thi
 * paddlepaddle==1.2.1
 * pkg-config, libflac-dev, libogg-dev, libvorbis-dev, libboost-dev, swig
 * scipy, resampy, SoundFile, python_speech_features
-* portaudio19-dev
-* pyaudio, pynput
+* swig_decoders (A library built by DeepSpeech when installing it; remember to clean the directory after finishing installing it)
 * tensorflow==1.12 (not required, but to note that all this breaks later TF versions)
 
 ## More Documents
