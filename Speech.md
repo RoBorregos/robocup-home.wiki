@@ -19,7 +19,7 @@ There is work to have an offline text-to-speech engine and the option to call an
 Also, there is work to train the models used to make the speech recognition. This is trying to fine-tunning the models with a very specific phrases specifically of the competition. For this, some internal dataset using a [website](https://bit.ly/home-dataset) has been created and tools like [kenlm](https://github.com/kpu/kenlm) are being used.
 
 ## Installation Requirements
-
+Check [this wiki page](https://github.com/RoBorregos/Robocup-Home/wiki/Speech-Requirements#speech-requirements).
 
 ## More Documents
 Comming soon.
