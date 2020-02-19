@@ -3,10 +3,10 @@ Welcome to the RoBorregos' Robocup@Home wiki! This is the repository of the RoBo
 
 ## Installation Requirements
 All the development is done for Ubuntu Linux 18 using the [ROS](https://www.ros.org/) platform in the Melodic version in an amd64 computer.
-* [Speech requirements](https://github.com/RoBorregos/Robocup-Home/wiki/Speech#installation-requirements)
+* [Speech requirements](https://github.com/RoBorregos/Robocup-Home/wiki/Speech-Requirements#speech-requirements)
 
-## Other Topics
-* [Speech](https://github.com/RoBorregos/Robocup-Home/wiki/Speech)
+## Wiki Pages
+* [Speech](https://github.com/RoBorregos/Robocup-Home/wiki/Speech#speech)
 
 ## Follow us
 [Facebook](https://www.facebook.com/RoBorregos/)
