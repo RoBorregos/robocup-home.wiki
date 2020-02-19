@@ -1,4 +1,4 @@
-# RoBorregos @Home
+# RoBorregos @Home Wiki
 Welcome to the RoBorregos' Robocup@Home wiki! This is the repository of the RoBorregos Robotics Team for the competition [@Home](https://athome.robocup.org/) of the [RoboCup](https://www.robocup.org/).
 
 ## Installation Requirements
