@@ -25,3 +25,10 @@ Tutorial is at the ROS [website](http://wiki.ros.org/ROS/Tutorials/MultipleMachi
 
 _Notes_:
 * This doesn't seem to work with VM, because others can't even ping it.
+
+### Hotspot, IPs, and Hostnames
+An option is to use one computer (desirable the master) as a hotspot to others machines. Linux enables this option in the WiFi options.
+* To set the address of the hotspot (master with `ROSCORE`) check [this](https://askubuntu.com/a/910326) to set `address1`, that in general will automatically be the .1 ip.
+* To assign by the MAC a static IP to each device check [this](https://unix.stackexchange.com/a/418125) for the hotspot computer.
+* To enable using hostnames instead of the IPs, check the additions to the `hosts` file in the hotspot computer [here](https://unix.stackexchange.com/a/16901).
+
