@@ -7,7 +7,7 @@ There are three computers where the system is going to be run. Here is some info
 * Jetson
 
 ## Running ROS on multiple machines
-Tutorial is at the ROS [website](http://wiki.ros.org/ROS/Tutorials/MultipleMachines). In general you only need to have all computers connected to the same network, all ports available of each computer, and the IP of everyone. The terminal variables (i.e. using [export](https://askubuntu.com/questions/58814/how-do-i-add-environment-variables)) are needed before running a node and for each terminal. 
+Tutorial is at the ROS [website](http://wiki.ros.org/ROS/Tutorials/MultipleMachines). The requirements are to have all computers in the same network, all ports available, and the IP of everyone. There isn't any configuration or adjustment beforehand, you can decide in any moment to use 1, 2, 3, etc. number of machines. The terminal variables (i.e. using [export](https://askubuntu.com/questions/58814/how-do-i-add-environment-variables)) are needed before running a node and for each terminal. 
 
 **Master**
 * It does not need to set any variable: `MASTER_URI` nor `ROS_IP`.
