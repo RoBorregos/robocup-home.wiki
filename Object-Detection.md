@@ -94,3 +94,5 @@ After cloning the repo, you have to upload the previous files you edited to the 
 Follow the commands,
 
 ![labeling](https://github.com/RoBorregos/Robocup-Home/blob/object_detection/object_detection/images/readme_images/labeling.png)
+
+![traning_folder](https://github.com/RoBorregos/Robocup-Home/blob/object_detection/object_detection/images/readme_images/training_folder.png)
