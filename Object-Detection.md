@@ -12,4 +12,55 @@ First, you need to set up the Google Colab notebook.
 
 **TODO:** explained commands for first steps
 
-After taking the pictures for the training, add the [split_images](https://github.com/RoBorregos/Robocup-Home/tree/develop/object_detection/scripts/split_images.py) script to the object_detection folder.
+After taking the pictures for the training, you have to reduce the resolution of the pictures (this reduces training time) and split the images into train/test folders.
+
+run the [transform_image_resolution.py](https://github.com/RoBorregos/Robocup-Home/tree/develop/object_detection/scripts/transform_image_resolution.py) script:
+```bash
+python transform_image_resolution.py -d ../images/ -s 800 600
+```
+- `-d` is the directory containing all the images.
+- `-s` is the resolution that will be applied to the images.
+
+run the [split_images](https://github.com/RoBorregos/Robocup-Home/tree/develop/object_detection/scripts/split_images.py) script.
+```bash
+python split_images.py -d ../images/complete_dataset -o ../images --train 80
+```
+- `-d` is the directory containing all the images.
+- `-o` is the directory where the train and test folder will be created.
+- `--train` is the percentage of images that will be used for training, 80% for train and %20 for test is the recommended. 
+
+Now you need to label the images, use the [labelimg](https://github.com/tzutalin/labelImg) open source tool to label all the pictures in both train/test directories (this is a tedious and long process).
+
+**As of this point you should have a `image` directory that contains your train and test images with respective xml file of each images.**
+
+Download the [generate_tfrecord.py](https://github.com/RoBorregos/Robocup-Home/tree/develop/object_detection/scripts/generate_tfrecord.py) script and change the `class_text_to_int` function by adding your own labels.
+```python
+def  class_text_to_int(row_label):
+	if row_label ==  'powerade':
+		return  1
+	elif row_label ==  'chocolate':
+		return  2
+	elif row_label ==  'dr_pepper':
+		return  3
+	elif row_label ==  'danup':
+		return  4
+	else:
+		None
+```
+
+Download the [labelmap](https://github.com/RoBorregos/Robocup-Home/blob/develop/object_detection/training/labelmap.pbtxt) file and change the `id` and `name` to your own labels. **NOTE:** Be consistent with the id you wrote on the `class_text_to_int` function.
+
+We are using the Faster-RCNN-Inception-V2 model. [Download the model here.](http://download.tensorflow.org/models/object_detection/faster_rcnn_inception_v2_coco_2018_01_28.tar.gz) Open the downloaded faster_rcnn_inception_v2_coco_2018_01_28.tar.gz file with a file archiver and extract the faster_rcnn_inception_v2_coco_2018_01_28 folder.
+
+Download the [faster_rcnn_inception_v2_pets](https://github.com/RoBorregos/Robocup-Home/blob/develop/object_detection/training/faster_rcnn_inception_v2_pets.config) file and change:
+
+- Line 9. Change `num_classes` to the number of different objects you want the classifier to detect.
+- Line 130. Change `num_examples` to the number of images you have in the `\images\test` directory.
+
+Now you have to upload all this files to your drive folder you created for Colab:
+
+- Upload the `generate_tfrecord.py` script to `your_folder/models/research/object_detection`
+- Download the [xml_to_csv.py](https://github.com/RoBorregos/Robocup-Home/tree/develop/object_detection/scripts/xml_to_csv.py) script and upload it to `your_folder/models/research/object_detection`
+- Create a folder in `your_folder/models/research/object_detection` named `training` and upload the `labelmap.pbtxt` and `faster_rcnn_inception_v2_pets.config` files.
+- Create a folder in `your_folder/models/research/object_detection` named `images` and upload the test/train folders containing the images and xml files.
+- Upload the `faster_rcnn_inception_v2_coco_2018_01_28` folder to the `object_detection` folder.
