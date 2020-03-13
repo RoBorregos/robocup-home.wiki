@@ -91,7 +91,7 @@ After cloning the repo, you have to upload the previous files you edited to the 
 
 ## Training 
 
-![test_image](https://github.com/RoBorregos/Robocup-Home/blob/object_detection/object_detection/images/readme_images/test_image.png)
+![test_model](https://github.com/RoBorregos/Robocup-Home/blob/object_detection/object_detection/images/readme_images/test_model.png)
 
 Follow the commands,
 
