@@ -24,6 +24,8 @@ python split_images.py -d ../images/complete_dataset -o ../images --train 80
 
 Now you need to label the images, use the [labelimg](https://github.com/tzutalin/labelImg) open source tool to label all the pictures in both train/test directories (this is a tedious and long process).
 
+![labeling](https://github.com/RoBorregos/Robocup-Home/blob/object_detection/object_detection/images/readme_images/labeling.png)
+
 **As of this point you should have a `image` directory that contains your train and test images with respective xml file of each images.**
 
 Download the [generate_tfrecord.py](https://github.com/RoBorregos/Robocup-Home/tree/develop/object_detection/scripts/generate_tfrecord.py) script and change the `class_text_to_int` function by adding your own labels.
@@ -89,12 +91,40 @@ After cloning the repo, you have to upload the previous files you edited to the 
 - Create a folder in `your_folder/models/research/object_detection` named `images` and upload the test/train folders containing the images and xml files.
 - Upload the `faster_rcnn_inception_v2_coco_2018_01_28` folder to the `object_detection` folder.
 
+Follow the notebook and continue with the commands.
+
 ## Training 
 
-![test_model](https://github.com/RoBorregos/Robocup-Home/blob/object_detection/object_detection/images/readme_images/test_model.png)
+Once you run the `xml_to_csv` and 	`generate_tfrecords` scripts, the next step is to run the `train.py` script to start the training, just keep following the notebook and after you run the train script in absence of errors, you should see and output like this:
 
-Follow the commands,
+```
+INFO:tensorflow:global step 1: loss = 25.45 (5.327 sec/step)
 
-![labeling](https://github.com/RoBorregos/Robocup-Home/blob/object_detection/object_detection/images/readme_images/labeling.png)
+........  
+........
+
+INFO:tensorflow:global step 1350: loss = 0.6345 (0.231 sec/step)  
+INFO:tensorflow:global step 1351: loss = 0.5220 (0.332 sec/step)  
+INFO:tensorflow:global step 1352: loss = 0.6718 (0.133 sec/step)  
+INFO:tensorflow:global step 1353: loss = 0.6758 (0.432 sec/step)  
+INFO:tensorflow:global step 1354: loss = 0.7454 (0.452 sec/step)  
+INFO:tensorflow:global step 1355: loss = 0.8354 (0.323 sec/step)
+```
+
+As we are running this in Colab, with 3-4 hours its pretty enough, every 5 minutes aprox the changes are automatically saved in the `training` folder. Stop the training with `CTRL + C`.
+
+The final step is to export your inference graph, the command is already in the notebook, the only thing you have to change is the `--trained_checkpoint_prefix` flag.  Go to the `training` folder and you will see some of the last checkpoints the model saved, copy the `id` of the last checkpoint and change it on the command:
+`--trained_checkpoint_prefix training/model.ckpt-158879`
 
 ![traning_folder](https://github.com/RoBorregos/Robocup-Home/blob/object_detection/object_detection/images/readme_images/training_folder.png)
+
+Finally, you can run the code in the last shell of the notebook to test your model, take new pictures to test the model and place them on a folder named `test_images`.
+
+Change the `IMAGE_NAME` on the script:
+```python
+IMAGE_NAME = 'test_images/IMG_0681.jpg'
+```
+
+Run the shell, you should see the image with the objects detected:
+
+![test_image](https://github.com/RoBorregos/Robocup-Home/blob/object_detection/object_detection/images/readme_images/test_image.png)
