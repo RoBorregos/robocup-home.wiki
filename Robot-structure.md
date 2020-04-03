@@ -1,0 +1,31 @@
+# Robot Structure
+## Overview
+What does the area do? Purpose?
+## Tech and materials used
+SolidWorks, 3D printing software, acrylic, PLA
+## Chasis
+### Overview
+Description of the part and its independent and dependent function to the rest of the robot
+### Pieces
+Dimensions, material and details of the pieces are detailed, information on the manufacturing process could also be added
+### Electronic components & software
+A description of the components found, how they are coupled and details about the wiring, as well as how it gets controlled
+Images of the assembled part in the CAD Software
+[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
+Images of the finished part
+[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
+## Elevator
+### Overview
+Description of the part and its independent and dependent function to the rest of the robot
+### Pieces
+Dimensions, material, and details of the pieces are detailed, information on the manufacturing process could also be added
+### Electronic components & software
+A description of the components found, how they are coupled and details about the wiring)
+##### (Images of the assembled part in the CAD Software)
+[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
+##### (Images of the finished part)
+[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
+## Additional modifications and improvements
+Additional modifications when assembling or that were not planned in the CAD design. Things to improve.
+## References/Support links
+Tutorials you followed, links to git or materials
