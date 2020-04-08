@@ -1,6 +1,6 @@
 # Navigation
 ## Actual Overview
-###What does the area do?
+### What does the area do?
 The 
 ### Program Structure
 > ![Si no se ve ir al link](https://drive.google.com/uc?id=1vq0oMBq2MWCH23EIM4ZcqgRqoRiQq8m8)
