@@ -7,7 +7,7 @@ The robot will run following the ROS [navigation stack](http://wiki.ros.org/navi
 > ![Si no se ve ir al link](https://drive.google.com/uc?id=1vq0oMBq2MWCH23EIM4ZcqgRqoRiQq8m8)
 https://docs.google.com/drawings/d/14l0lGAiWOgWu8nEm3SzZ3omyRbF2lD989_k5qUHXpCE/edit?usp=sharing
 ## Tech used
-Arduino, RpLidar A1, BNO055
+Arduino, RpLidar A1, BNO055, Python, C++
 ## Control
 Short description of the programming module
 ### [Code section title]
