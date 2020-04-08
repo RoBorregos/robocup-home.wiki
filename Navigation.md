@@ -1,5 +1,5 @@
 # Navigation
-## Actual Overview
+## Actual State Overview
 The robot will run following the ROS [navigation stack](http://wiki.ros.org/navigation).
 ## Requirements
 * [Hardware Requirements](http://wiki.ros.org/navigation#Hardware_Requirements)
@@ -43,9 +43,9 @@ if(x=y){
     return "they are different"
 }
 `
-## Action Server Algorithm
+## [WIP] Action Server Algorithm
 This is the actual action server algorithm that is being used, it receives a `string` and looks for its `PoseStamped` value in a JSON. For more details of the doe visit the [navigation action code](https://github.com/RoBorregos/Robocup-Home/tree/new_navigation/catkin_home/src/nav/actions/src).
-### [Navigation Action Server]
+### Navigation Action Server
 ```python
 def __init__(self, name):
         self._action_name = name
