@@ -40,8 +40,8 @@ def __init__(self, name):
         self._as = actionlib.SimpleActionServer(self._action_name, actionlib_tutorial.msg.navServAction, execute_cb=self.execute_cb, auto_start = False)
         self._as.start()
 ```
-## Instalation Requirements
 ## Additional modifications and improvements
 Additional modifications or things to improve.
 ## References/Support links
-Tutorials you followed, links to git
+* [RPLidar Setup and Tutorials](https://github.com/Slamtec/rplidar_ros)
+* [Actionlib tutorials](http://wiki.ros.org/actionlib/Tutorials)
