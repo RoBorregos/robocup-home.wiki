@@ -43,5 +43,5 @@ def __init__(self, name):
 ## Additional modifications and improvements
 Additional modifications or things to improve.
 ## References/Support links
-* [RPLidar Setup and Tutorials](https://github.com/Slamtec/rplidar_ros)
+* [RpLidar Setup and Tutorials](https://github.com/Slamtec/rplidar_ros)
 * [Actionlib tutorials](http://wiki.ros.org/actionlib/Tutorials)
