@@ -18,7 +18,7 @@ The robot size is 53cm x 53cm x170cm, it is made with 30mm extruded aluminum pro
 ## Robot arm
 ### Overview
 We decided to use a robot arm created by AngelLM named Thor because we only need to detect and take little objects (maximum 0.5 kg) also this choice was the cheapest and fastest. 
-We've put the robot arm Thor in the front part of our robot clamping by a alluminium plate screwed in a alluminium profile. That give us a range of 180 degrees with radius of almost 60 centimeters in horizontal position incluiding the claw. 
+We've put the robot arm Thor in the front part of our robot clamping by an alluminium plate screwed in an alluminium profile. That give us a range of 180 degrees with radius of almost 60 centimeters in horizontal position incluiding the claw. 
 ### Pieces
 We use PLA for all articulations but we recommend to use ABS or PETG. This because have better mechanical properties.
 We attach where we found the robot arm (it's explained at all). https://github.com/AngelLM/Thor
