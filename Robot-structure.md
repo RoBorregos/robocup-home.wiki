@@ -2,10 +2,10 @@
 ## Overview
 What does the area do? Purpose?
 ## Tech and materials used
-SolidWorks, 3D printing software, acrylic, PLA
+SolidWorks, 3D printing software, acrylic, PLA, aluminum
 ## Chasis
 ### Overview
-Description of the part and its independent and dependent function to the rest of the robot
+The robot has a square base where the PCB's and the battery go, in addition to the lidar and the Kinect. Then it has 3 aluminum profiles of 150 cm arranged in a "T" shape through which the elevator that will carry the arm will run and finally a neck with 2 degrees of freedom in which the upper Intel camera and the microphones are located.
 ### Pieces
 Dimensions, material and details of the pieces are detailed, information on the manufacturing process could also be added
 ### Electronic components & software
