@@ -5,7 +5,7 @@ What does the area do? Purpose?
 Structure:
 SolidWorks, acrylic, PLA, aluminum, milling machine and laser cut machine.
 Robot arm:
-3d printers (Ender 3 and Zortrax M300) and Cura slicer.
+3d printers (Ender 3 and Zortrax M300), PLA and Cura slicer.
 ## Chasis
 ### Overview
 The robot has a square base where the PCB's and the battery go, in addition to the lidar and the Kinect. Then it has 3 aluminum profiles of 150 cm arranged in a "T" shape through which the elevator that will carry the arm will run and finally a neck with 2 degrees of freedom in which the upper Intel camera and the microphones are located.
@@ -21,7 +21,7 @@ We decided to use a robot arm created by AngelLM named Thor because we only need
 We've put the robot arm Thor in the front part of our robot clamping by a alluminium plate screwed in a alluminium profile. That give us a range of 180 degrees with radius of almost 60 centimeters in horizontal position incluiding the claw. 
 ### Pieces
 We use PLA for all articulations but we recommend to use ABS or PETG. This because have better mechanical properties.
-We attach where we found the robot arm (it's explained at all). https://github.com/AngelLM/Thor/wiki/Component-list
+We attach where we found the robot arm (it's explained at all). https://github.com/AngelLM/Thor
 ## Elevator
 ### Overview
 Description of the part and its independent and dependent function to the rest of the robot
