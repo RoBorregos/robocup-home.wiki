@@ -1,5 +1,5 @@
 ## Overview
-The main engine is in charge of administering the tasks performed by the robot. This involves contacting the action servers exposed by the navigation stack, object detection module and the arm component. When monitoring the tasks, the main engine is responsible for the interactions between the tasks performed, the current state of the tasks and giving feedback to the user if an error is triggered or a task is skipped. A new task is triggered via the parser when the user submits a voice command.
+The main engine is in charge of administering the tasks performed by the robot. This involves contacting the action servers exposed by the navigation stack, object detection module and the arm component. When monitoring the tasks, the main engine is responsible for the interactions between the tasks performed, the current state of the tasks and giving feedback to the user if an error is triggered or a task is skipped. A new task is triggered via the **parser** when the user submits a voice command.
 
 ## Reading this page
 _Italics_ will be used when talking about a file, script or package found in the repository <br>
