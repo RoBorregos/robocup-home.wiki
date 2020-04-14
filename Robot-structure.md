@@ -11,10 +11,7 @@ Robot arm:
 The robot has a square base where the PCB's and the battery go, in addition to the lidar and the Kinect. Then it has 3 aluminum profiles of 150 cm arranged in a "T" shape through which the elevator that will carry the arm will run and finally a neck with 2 degrees of freedom in which the upper Intel camera and the microphones are located.
 ### Pieces
 The robot size is 53cm x 53cm x170cm, it is made with 30mm extruded aluminum profiles and 6.4mm x 38.1mm aluminum angles cut to a width of 29.5mm. All aluminum cuts were made with a band saw and then honed on a milling machine.
-##### (Images of the assembled part in the CAD Software)
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
-##### (Images of the finished part)
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
+![Captura de pantalla (325)](https://user-images.githubusercontent.com/47438412/79181189-756dfa00-7dd1-11ea-920d-1b4b89c07449.png)
 ## Robot arm
 ### Overview
 We decided to use a robot arm created by AngelLM named Thor because we only need to detect and take little objects (maximum 0.5 kg) also this choice was the cheapest and fastest. 
