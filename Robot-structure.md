@@ -2,9 +2,9 @@
 ## Overview
 What does the area do? Purpose?
 ## Tech and materials used
-Structure:
+* Structure:
 SolidWorks, acrylic, PLA, aluminum, milling machine and laser cut machine.
-Robot arm:
+* Robot arm:
 3d printers (Ender 3 and Zortrax M300), PLA and Cura slicer.
 ## Chasis
 ### Overview
