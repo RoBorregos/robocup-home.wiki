@@ -4,7 +4,7 @@ Navigation is still in the process of being interconnected to the main engine an
 ## Requirements
 * [Hardware Requirements](http://wiki.ros.org/navigation#Hardware_Requirements)
 * **Tech used**: ROS, Arduino, RpLidar A1, BNO055, Python, C++
-## Navigation Stack ROS Packages
+## ROS Package dependencies
 * [RPLidar ROS package](http://wiki.ros.org/rplidar)
 * [ROS Navigation Stack](http://wiki.ros.org/navigation)
 * [Hector SLAM](http://wiki.ros.org/hector_slam)
