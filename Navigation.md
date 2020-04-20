@@ -1,6 +1,6 @@
 # Navigation
 ## Actual State Overview
-The robot will run following the ROS [navigation stack](http://wiki.ros.org/navigation).
+The robot will run following the ROS [navigation stack guide](http://wiki.ros.org/navigation/Tutorials/RobotSetup).
 ## Requirements
 * [Hardware Requirements](http://wiki.ros.org/navigation#Hardware_Requirements)
 * [ROS Navigation Stack](https://github.com/ros-planning/navigation)
