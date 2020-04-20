@@ -31,7 +31,7 @@ if(x=y){
 ### [Code section title]
 
 ## [WIP] Action Server Algorithm
-This is the actual action server algorithm that is being used, it receives a `string` and looks for its `PoseStamped` value in a JSON. For more details of the code visit the [navigation action code](https://github.com/RoBorregos/Robocup-Home/tree/new_navigation/catkin_home/src/nav/actions/src).
+This is the actual action server algorithm that is being used, it receives a `string` and looks for its `PoseStamped` value in a JSON. For more details of the code visit the [navigation action code](https://github.com/RoBorregos/Robocup-Home/tree/develop/catkin_home/src/navigation/actions/scripts).
 ### Navigation Action Server
 ```python
 def __init__(self, name):
