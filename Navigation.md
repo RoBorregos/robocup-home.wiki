@@ -4,11 +4,17 @@ The robot will run following the ROS [navigation stack](http://wiki.ros.org/navi
 ## Requirements
 * [Hardware Requirements](http://wiki.ros.org/navigation#Hardware_Requirements)
 * [ROS Navigation Stack](https://github.com/ros-planning/navigation)
-### Program Structure
-> ![Si no se ve ir al link](https://drive.google.com/uc?id=1vq0oMBq2MWCH23EIM4ZcqgRqoRiQq8m8)
+### Tech used
+ROS, Arduino, RpLidar A1, BNO055, Python, C++
+## Navigation Stack ROS Packages
+* [RPLidar ROS package](http://wiki.ros.org/rplidar)
+* [ROS Navigation Stack](http://wiki.ros.org/navigation)
+* [Hector SLAM](http://wiki.ros.org/hector_slam)
+* [Robot State Publisher](http://wiki.ros.org/robot_state_publisher)
+* [ROS Serial for Arduino](http://wiki.ros.org/rosserial_arduino)
+### Navigation diagram
+> ![Diagram](https://drive.google.com/uc?id=1vq0oMBq2MWCH23EIM4ZcqgRqoRiQq8m8)
 https://docs.google.com/drawings/d/14l0lGAiWOgWu8nEm3SzZ3omyRbF2lD989_k5qUHXpCE/edit?usp=sharing
-## Tech used
-Arduino, RpLidar A1, BNO055, Python, C++
 ## Control
 Short description of the programming module
 ### [Code section title]
@@ -26,8 +32,6 @@ if(x=y){
     return "they are different"
 }
 `
-## Navigation Stack ROS Packages
-* [Lidar ROS package](http://wiki.ros.org/rplidar)
 ### [Code section title]
 
 ## [WIP] Action Server Algorithm
