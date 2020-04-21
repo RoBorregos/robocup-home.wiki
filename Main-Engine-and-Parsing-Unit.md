@@ -142,9 +142,46 @@ new_action = Action(msg.intent,
 
 The only exception is the *stop* action which is immediately triggered with absolute priority over anything else, to ensure the safety of the users interacting with the robot.
 
+When a new action is added to the queue the current action running is not preempted. When an action reaches the first spot in the queue (or if the queue was empty before it entered) it gets *triggered*. This means:
+1. Creating a new action client.
+2. Deleting the previous action from the queue and add it to history[].
+3. Sending the Goal to the action server.
+4. Keep it running until a SUCCEEDED, ABORTED or LOST state is reached. 
+
+When an action is running it is constantly being monitored in the *monitor* function.
+
+
+## Action class
+The constructor of the class receives the following parameters:
+```python
+def __init__(self, id, action_client_binded, args)
+``` 
+A specific function declared for each type of action containing the Goal and steps to contact the action server related to the action is declared. 
+For example, *go_to* uses the _navSerAction_ action server, and has a Goal of type _navServGoal_ so the method is the following:
+```python
+  def go_to(self):
+        print("Setting goal,filling it and contacting action server of bring_something")
+        GoToAction = actions.msg.navServAction
+        self.run_action_client(GoToAction)
+        goal = actions.msg.navServGoal()
+        goal.target_location = "kitchen"
+        self.action_client.send_goal(goal)
+```
+The Action class also exposes the state of the action for the action_manager. According to ROS, this state can take one of the following values:
+```python 
+ ["PENDING", "ACTIVE", "RECALLED","REJECTED", "PREEMPTED", "ABORTED", "SUCCEEDED", "LOST"]
+```
+When an action is first introduced into the action queue it has a state of PENDING. And when the action runs its state changes to ACTIVE. In the happy path, the action will reach SUCCEEDED, but error states can also be reached like LOST or ABORTED. The action server is in charge of updating this state accordingly.
+
 ## Installation Requirements
+NA
+
 ## Additional modifications and improvements
-Additional modifications or things to improve.
+
+* MultiQueue Actions.
+* Improved change of STATE of actions.
+* Error handling.
+
 ## References/Support links
 
 [RASA](https://rasa.com/docs/rasa/)
