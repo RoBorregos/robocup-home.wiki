@@ -23,7 +23,7 @@ The robot will run following the ROS [navigation stack guide](http://wiki.ros.or
 At the moment, we have this core transform tree implemented:
 > ![Transform diagram](https://github.com/RoBorregos/Robocup-Home/blob/nav_wiki/catkin_home/src/navigation/wiki/images/transform_tree.png)
 ### TODO: Goal Set
-We still have to set an intermediate node that processes the information sent to the **Navigation Action Server** and releases the `/goal` topic.
+We still have to set an intermediate node that processes the information sent from the **Navigation Action Server** and releases the `/goal` topic.
 ## [WIP] Action Server Algorithm
 This is the actual action server algorithm that is being used, it receives a `string` and looks for its `PoseStamped` value in a JSON. For more details of the code visit the [navigation action code](https://github.com/RoBorregos/Robocup-Home/tree/develop/catkin_home/src/navigation/actions/scripts).
 ##
