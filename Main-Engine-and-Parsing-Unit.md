@@ -17,12 +17,15 @@ Python 2.17, actionlib, RASA
 For intent classification, entity extraction and conversation tracking the [RASA](https://rasa.com/) framework is being used. 
 
 First, some definitions:
-* intent: What the user means with the sentence given. Ex: `Please be quiet  (intent: Shut up)`
-* entities: Relevant pieces of information given in the sentence. Ex:` Ah man, a [burger](https://www.in-n-out.com/menu#doubledouble) would be awesome right now `
+* intent: What the user means with the sentence given. Ex: Please be quiet  (intent: Shut up)
+* entities: Relevant pieces of information given in the sentence. Ex: Ah man, a [burger](https://www.in-n-out.com/menu#doubledouble) would be awesome right now 
 
-With those concepts in mind, RASA works in the following way:
+To add a new intent for the RASA unit three steps must be performed:
+1. Add intent examples in the *data.nlu* file.
+2. Add story examples in the *stories.nlu* file.
+3. Re-train the model with the new data.
 
-
+The RASA endpoint is located in [ ](http://localhost:5005/webhooks/rest/webhook).
 
 ## parser
 The parser receives a string from the Speech to Text (STT) module and outputs the intent of the user and arguments.
@@ -143,4 +146,6 @@ The only exception is the *stop* action which is immediately triggered with abso
 ## Additional modifications and improvements
 Additional modifications or things to improve.
 ## References/Support links
+
+[RASA](https://rasa.com/docs/rasa/)
 Tutorials you followed, links to git
