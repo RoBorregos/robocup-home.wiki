@@ -13,6 +13,17 @@ Python 2.17, actionlib, RASA
 * _action_selectors/parser.py_
 * _rasa_ 
 
+## RASA
+For intent classification, entity extraction and conversation tracking the [RASA](https://rasa.com/) framework is being used. 
+
+First, some definitions:
+* intent: What the user means with the sentence given. Ex: `Please be quiet  (intent: Shut up)`
+* entities: Relevant pieces of information given in the sentence. Ex:` Ah man, a [burger](https://www.in-n-out.com/menu#doubledouble) would be awesome right now `
+
+With those concepts in mind, RASA works in the following way:
+
+
+
 ## parser
 The parser receives a string from the Speech to Text (STT) module and outputs the intent of the user and arguments.
 The _possible_actions.csv_ file has the domain of actions known by the robot.
@@ -101,7 +112,7 @@ def publish_bring_something(self, intent, args):
 * _main_engine/action_manager.py_ 
 * _main_engine/Action_ class
 
-### action_manager
+## action_manager
 The action manager receives an action message defined in the _intercom.action_selector_cmd_ file with the following structure:
 
 ```c++
