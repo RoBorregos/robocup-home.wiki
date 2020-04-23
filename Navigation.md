@@ -15,7 +15,7 @@ Navigation is still in the process of being interconnected to the main engine an
 ## Robot Setup
 ### Setting up transforms
 For frame transforms between sensor streams, base frame and odometry we use a [URDF robot model](https://github.com/RoBorregos/Robocup-Home/blob/develop/catkin_home/src/navigation/robot_description/urdf/robot_description.urdf) powered by the Robot State Publisher package.
-> ![Robot_model](./multimedia/nav/images/robot_model.jpg)
+> ![Robot_model](./multimedia/nav/images/robot_model.png)
 ### Getting a map
 We decided to use Hector Slam's mapping package because it can provide a map accurately without the need of odometry.
 ## [WIP] Navigation stack
