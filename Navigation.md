@@ -84,7 +84,7 @@ y = y + delta_y;
 th = th + delta_th;
 ```
 ## Additional modifications and improvements
-Additional modifications or things to improve.
+We still need to create a model capable to simulate the robot behavior of the `base_control` module in Gazebo for further reasearch and testing.
 ## References/Support links
 * [RpLidar Setup and Tutorials](https://github.com/Slamtec/rplidar_ros)
 * [Actionlib tutorials](http://wiki.ros.org/actionlib/Tutorials)
