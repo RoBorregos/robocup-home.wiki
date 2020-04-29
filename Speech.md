@@ -8,8 +8,8 @@ The speech to text consists in 4 components that each is a ROS nodes with topics
 1. **devices/AudioCapturer[python]**: It is a node that captures the audio using [PyAudio](https://pypi.org/project/PyAudio/) and publishes it to the topic "rawAudioChunk".
 2. **devices/InputAudio[c++]**: A node that takes the chunks of audio and, using [RNNoise](https://people.xiph.org/~jm/demo/rnnoise/), checks for a voice, removes the noise, and publishes it to the topic "UsefulAudio".
 3. **action_selectors/hear[python]**: A node that checks if there is an internet connection, to know whether to call the offline or online engine.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-The offline engine is in this node, calls [DeepSpeech2](https://arxiv.org/abs/1512.02595) with the content of the topic "UsefulAudio", converts it to text, and publishes it to the topic "RawInput".  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;-Regarding the online engine, this node processes the audio of "UsefulAudio" do a resample of 16KHz and publishes it in a new topic called "UsefulAudio16kHZ". 
+-The **offline engine** is in this node, calls [DeepSpeech2](https://arxiv.org/abs/1512.02595) with the content of the topic "UsefulAudio", converts it to text, and publishes it to the topic "RawInput".  
+-Regarding the **online engine**, this node processes the audio of "UsefulAudio" do a resample of 16KHz and publishes it in a new topic called "UsefulAudio16kHZ". 
 4. **action_selectors/azureSpeechText[c++]**: A node that takes the audio published in the topic "UsefulAudio16kHZ" and send it to the [Azure SpeechToText API](https://azure.microsoft.com/es-mx/services/cognitive-services/speech-to-text/), receives the text and publishes it to the topic "RawInput".
 *These are not the actual names of components.
 
