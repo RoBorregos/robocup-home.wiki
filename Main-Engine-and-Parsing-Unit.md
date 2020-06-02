@@ -25,7 +25,7 @@ To add a new intent for the RASA unit three steps must be performed:
 2. Add story examples in the *stories.nlu* file.
 3. Re-train the model with the new data.
 
-The RASA endpoint is located in [ ](http://localhost:5005/webhooks/rest/webhook).
+The RASA endpoint is located in [this url](http://localhost:5005/webhooks/rest/webhook).
 
 ## parser
 The parser receives a string from the Speech to Text (STT) module and outputs the intent of the user and arguments.
