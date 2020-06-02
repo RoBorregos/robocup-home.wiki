@@ -16,14 +16,14 @@ The speech to text consists in 4 components that each is a ROS nodes with topics
 There is a transition from the ROS package `audio_commons`.
 
 ### Miscellaneous
-* **Retrain LM**: To reduce and adapt the LM to our case, [kenlm](https://github.com/kpu/kenlm) is used. With the kenlm's `lmplz`, `filter` and `build_binary` a "fine-tunning" is done to generate a new adapted LM with specific phrases of the competition. 
+* **Retrain LM**: To reduce and adapt the LM to our case, [kenlm](https://github.com/kpu/kenlm) is used. With the kenlm's `lmplz`, `filter` and `build_binary` a "fine-tunning" is done to generate a new adapted LM with specific phrases of the competition. Check it [here](https://colab.research.google.com/drive/19yFRsJxfKhZDz-MX0GhfKwGs-Tlzw7ay).
 * **Others**: An internal dataset using a [website](https://bit.ly/home-dataset) has been created to fine-tune the speech model.
 
 ## Working on
-There is work to update the DeepSpeech to the lastest releases and use a newer PaddlePaddle for it. Also, review the use of TFLite to create DP2 to make inference faster. Other things are speaker localization and hot-word detection.
+There is work to update the DeepSpeech to the lastest releases and use a newer PaddlePaddle for it. Also, review the use of TFLite to implement DS2 to make inference faster. Other things are speaker localization and hot-word detection.
 
 ## Installation Requirements
 Check [this wiki page](https://github.com/RoBorregos/Robocup-Home/wiki/Speech-Requirements#speech-requirements).
 
-## More Documents
-Comming soon.
+## Documents
+* A review of the speech-related technologies we have used and use [here](https://docs.google.com/document/d/e/2PACX-1vRK65RH9Fs-2zWzggWJzXKEDN0QfSXC9-ORRLN-8DTEVedc2VYEYrcf5gd55K7siCwB_qCtXdFiyvFD/pub).
