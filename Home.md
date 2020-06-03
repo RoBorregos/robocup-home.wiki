@@ -11,6 +11,10 @@ All the development is done for Ubuntu Linux 18 using the [ROS](https://www.ros.
 * [Navigation](https://github.com/RoBorregos/Robocup-Home/wiki/Navigation)
 * [Main Engine and Parsing Unit](https://github.com/RoBorregos/Robocup-Home/wiki/Main-Engine-and-Parsing-Unit)
 * [Object Detection](https://github.com/RoBorregos/Robocup-Home/wiki/Object-Detection)
+* [Docs and References](https://github.com/RoBorregos/Robocup-Home/wiki/General-Docs-and-References#general-documents-and-references)
 
 ## Follow us
-[Facebook](https://www.facebook.com/RoBorregos/)
+For more, don't forget to follow us in our social media and website:
+* [roborregos.com](http://roborregos.com/)
+* Facebook page [fb.com/roborregos](https://www.facebook.com/RoBorregos/)
+* YouTube [channel](https://www.youtube.com/channel/UCeSvAh96bXA3CcRGc4u7_oA)
