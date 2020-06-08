@@ -24,15 +24,14 @@ There is a ["wrapper" for ROS](https://github.com/IntelRealSense/realsense-ros) 
 * The docs says that you shouldn't hold too many frames because the camera will run out of memory. The reason seems unknown, but it easily happens.
 * There are some depth filters that give good results, but others, like hole-filling, tend to, i.e., invent almost half of the frame. Also, check the different density modes.
 * The option of align-to color to/from depth is key and powerful, but check the results of doing it in each directions.
-* Key examples: [basic align](https://github.com/IntelRealSense/librealsense/tree/master/examples/align), [advanced align](https://github.com/IntelRealSense/librealsense/tree/master/examples/align-advanced), [measure](https://github.com/IntelRealSense/librealsense/tree/master/examples/measure).
 * The use of the "pipe" to access the camera gives good options to choose the camera (by model, by serial num, etc.), even it suppose can automatically handles disconnections/changes.
 * Seems that (all of?) the processing is done in the device; only be careful that the device can get hot.
-* There is an [util program](https://github.com/IntelRealSense/librealsense/tree/master/tools/realsense-viewer) to view the camera's different streams.
 
 ### Links
 * Reference [page](https://www.intelrealsense.com/depth-camera-d435i/) and [datasheet](https://www.intelrealsense.com/wp-content/uploads/2020/05/Intel-RealSense-D400-Series-Datasheet-May-2020.pdf) with specs, configuration options, advices, etc.
 * Main [github organization](https://github.com/IntelRealSense) and library [repository](https://github.com/IntelRealSense/librealsense).
-* Good [c++ examples](https://github.com/IntelRealSense/librealsense/tree/master/examples).
+* Good [c++ examples](https://github.com/IntelRealSense/librealsense/tree/master/examples); key ones: [basic align](https://github.com/IntelRealSense/librealsense/tree/master/examples/align), [advanced align](https://github.com/IntelRealSense/librealsense/tree/master/examples/align-advanced), [measure](https://github.com/IntelRealSense/librealsense/tree/master/examples/measure).
+* [Program](https://github.com/IntelRealSense/librealsense/tree/master/tools/realsense-viewer) to view in realtime the camera's different streams.
 
 ## Algorithm Overview
 Coming soon...
