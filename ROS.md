@@ -45,4 +45,4 @@ By the team:
 * A ROS basics talk (spanish) [video 1](https://www.facebook.com/361257867414530/videos/516178775840969), [video 2](https://www.facebook.com/361257867414530/videos/418029539091344).
 
 ## Other Wikis
-* Run ROS nodes across multiple computers, [wiki](https://github.com/RoBorregos/Robocup-Home/wiki/Computers#running-ros-on-multiple-machines).
+* Run ROS nodes across multiple computers, [wiki](https://github.com/RoBorregos/Robocup-Home/wiki/ROS-Multiple-Machines#running-ros-across-multiple-machines).
