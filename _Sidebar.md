@@ -3,7 +3,8 @@
   * **[Requirements](https://github.com/RoBorregos/Robocup-Home/wiki/Speech-Requirements#speech-requirements)**
 * **[Navigation](https://github.com/RoBorregos/Robocup-Home/wiki/Navigation)**
 * **[Computers](https://github.com/RoBorregos/Robocup-Home/wiki/Computers#computers)**
-  * **[ROS on multiple machines](https://github.com/RoBorregos/Robocup-Home/wiki/Computers#running-ros-on-multiple-machines)**
+* **[ROS](https://github.com/RoBorregos/Robocup-Home/wiki/ROS#ros)**
+  * **[Across multiple machines](https://github.com/RoBorregos/Robocup-Home/wiki/ROS-Multiple-Machines#running-ros-across-multiple-machines)**
 * **[Object Detection](https://github.com/RoBorregos/Robocup-Home/wiki/Object-Detection)**
 * **[Main Engine and Parser](https://github.com/RoBorregos/Robocup-Home/wiki/Main-Engine-and-Parsing-Unit)**
 * **[Robot Structure](https://github.com/RoBorregos/Robocup-Home/wiki/Robot-structure#robot-structure)**
