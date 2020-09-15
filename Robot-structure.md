@@ -19,6 +19,8 @@ We've put the robot arm Thor in the front part of our robot clamping by an allum
 ### Pieces
 We use PLA for all articulations but we recommend to use ABS or PETG. This because have better mechanical properties.
 We attach where we found the robot arm (it's explained at all). https://github.com/AngelLM/Thor
+### Drivers
+We did some tests with different stepper drivers (A4988,DRV8825 and TMC2208) and we decided to use TMC 2208.
 ## [WIT] Elevator
 ### Overview
 Description of the part and its independent and dependent function to the rest of the robot
