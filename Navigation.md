@@ -83,8 +83,13 @@ x = x + delta_x;
 y = y + delta_y;
 th = th + delta_th;
 ```
-## Additional modifications and improvements
-We still need to create a model capable to simulate the robot behavior of the `base_control` module in Gazebo for further reasearch and testing.
+### Odometry Processing Simulation
+Model capable to simulate the robot behavior of the `base_control` module in Rviz.  
+This launch runs an extra node called encoders_simulation, simulating ticks of the encoders of the robot.
+#### Run
+```shell
+roslaunch src/navigation/base_control/launch/test/odometry_rviz.launch
+```
 ## References/Support links
 * [RpLidar Setup and Tutorials](https://github.com/Slamtec/rplidar_ros)
 * [Actionlib tutorials](http://wiki.ros.org/actionlib/Tutorials)
