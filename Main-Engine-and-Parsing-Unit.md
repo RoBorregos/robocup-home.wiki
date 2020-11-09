@@ -182,6 +182,21 @@ NA
 * Improved change of STATE of actions.
 * Error handling.
 
+## How to run
+1. Open two terminals in the root folder.
+2. On the first terminal, navigate to the rasa folder and source the python environment for the rasa framework in one of them:
+`cd rasa/ && source venv/bin/activate `
+4. Run the rasa server, a message should appear confirming that the server started correctly:
+`./runrasa.bash`
+
+5. On the second terminal, go into the catkin workspace:
+` cd catkin_home/`
+6. Source the ros environment in the other terminal:
+`source devel/setup.bash`
+7. Launch the ros node from action_selectors/parser.py and main_engine/src/main_engine/action_manager.py:
+`roslaunch catkin_home/src/main_engine/launch/engine_and_parser_launch.launch`
+8. ????
+9. Profit!
 ## References/Support links
 
 [RASA](https://rasa.com/docs/rasa/)
