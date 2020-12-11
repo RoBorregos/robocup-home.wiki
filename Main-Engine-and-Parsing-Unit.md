@@ -156,18 +156,21 @@ The constructor of the class receives the following parameters:
 ```python
 def __init__(self, id, action_client_binded, args)
 ``` 
-A specific function declared for each type of action containing the Goal and steps to contact the action server related to the action is declared. 
-For example, *go_to* uses the _navSerAction_ action server, and has a Goal of type _navServGoal_ so the method is the following:
+In this class there are generic functions related to logging, updating and getting feedback for all the actions in the robot. A specific implementation of the actions is implemented in classes that inherit from this base class. To implement the execution part of the action, the method `def run()` must be overloaded in the child classes.
+For example, the following code corresponds to the `run()` method of the pick_up class:
+
 ```python
-  def go_to(self):
-        print("Setting goal,filling it and contacting action server of bring_something")
-        GoToAction = actions.msg.navServAction
-        self.run_action_client(GoToAction)
-        goal = actions.msg.navServGoal()
-        goal.target_location = "kitchen"
+  def run(self):
+        print("Setting goal,filling it and contacting action server of pick_up")
+        ArmAction = rb_home_arm.msg.ArmAction
+        self.run_action_client(ArmAction)
+        print("Done initial contact with server")
+        goal = rb_home_arm.msg.ArmGoal()
+        goal.object = self.args
+        goal.type_of_movement = "pick_up"
         self.action_client.send_goal(goal)
 ```
-The Action class also exposes the state of the action for the action_manager. According to ROS, this state can take one of the following values:
+The base Action class also exposes the state of the action for the action_manager. According to ROS, this state can take one of the following values:
 ```python 
  ["PENDING", "ACTIVE", "RECALLED","REJECTED", "PREEMPTED", "ABORTED", "SUCCEEDED", "LOST"]
 ```
