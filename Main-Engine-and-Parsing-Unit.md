@@ -185,6 +185,11 @@ NA
 * Improved change of STATE of actions.
 * Error handling.
 
+
+## Testing
+The unit tests for the action_manager are located in the catkin_home/src/main_engine/test folder. Some basic tests are performed related to the operations of creating and removing actions from the actions queue.
+
+
 ## How to run
 1. Open two terminals in the root folder.
 2. On the first terminal, navigate to the rasa folder and source the python environment for the rasa framework in one of them:
