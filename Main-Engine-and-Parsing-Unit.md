@@ -1,9 +1,9 @@
 ## Overview
-The main engine is in charge of administering the tasks performed by the robot. This involves contacting the action servers exposed by the navigation stack, object detection module, and the arm component. When monitoring the tasks, the main engine is responsible for the interactions between the tasks performed, the current state of the tasks and giving feedback to the user if an error is triggered or a task is skipped. A new task is triggered via the **parser** when the user submits a voice command.
+The main engine is in charge of administering the tasks performed by the robot. This involves contacting the action servers exposed by the navigation stack, object detection module, and the arm component. When monitoring the tasks, the main engine is responsible for the interactions between the tasks performed, the current state of the tasks, and giving feedback to the user if an error is triggered or a task is skipped. A new task is triggered via the **parser** when the user submits a voice command.
 
 ## Reading this page
-_Italics_ will be used when talking about a file, script or package found in the repository <br>
-**Bold** will be used when talking about a function, class or component found in the code. 
+_Italics_ will be used when talking about a file, script, or package found in the repository <br>
+**Bold** will be used when talking about a function, class, or component found in the code. 
 
 ## Tech used
 Python 2.17, actionlib, RASA
@@ -14,7 +14,7 @@ Python 2.17, actionlib, RASA
 * _rasa_ 
 
 ## RASA
-For intent classification, entity extraction and conversation tracking the [RASA](https://rasa.com/) framework is being used. 
+For intent classification, entity extraction, and conversation tracking the [RASA](https://rasa.com/) framework is being used. 
 
 First, some definitions:
 * intent: What the user means with the sentence given. Ex: Please be quiet  (intent: Shut up)
@@ -30,7 +30,7 @@ The RASA endpoint is located in [this url](http://localhost:5005/webhooks/rest/w
 ## parser
 The parser receives a string from the Speech to Text (STT) module and outputs the intent of the user and arguments.
 The _possible_actions.csv_ file has the domain of actions known by the robot.
-Every time a new functionality is added to the robot it must be updated this file to add it.
+Every time new functionality is added to the robot it must be updated this file to add it.
 The fields found in the CSV are the following:
 | cmd_id             | cmd_category           | cmd_priority                     | requires_args | action_client            |
 |--------------------|------------------------|----------------------------------|---------------|--------------------------|
@@ -78,7 +78,7 @@ All current actions are limited to one type of argument, but multiple values can
 
 `Pick up the apple and soda please, Mr. Robot`
 
-The only exception to the rule above, as of right now, is the intent *bring_something* which involves both *place* and *object* type of arguments. To handle this edge case, a new concept was introduced into the design structure: *meta_actions*.
+The only exception to the rule above, as of right now, is the intent *bring_something* which involves both the *place* and *object* types of arguments. To handle this edge case, a new concept was introduced into the design structure: *meta_actions*.
 
 ### Meta_actions
 A meta_action is defined as an action that encapsulates several base actions to be completed. The best example for this concept is *bring_something* which actually involves *go_to*, *approach*, *center*, *pick_up* and *go_to* actions to be completed.
@@ -146,7 +146,7 @@ When a new action is added to the queue the current action running is not preemp
 1. Creating a new action client.
 2. Deleting the previous action from the queue and add it to history[].
 3. Sending the Goal to the action server.
-4. Keep it running until a SUCCEEDED, ABORTED or LOST state is reached. 
+4. Keep it running until a SUCCEEDED, ABORTED, or LOST state is reached. 
 
 When an action is running it is constantly being monitored in the *monitor* function.
 
@@ -156,7 +156,7 @@ The constructor of the class receives the following parameters:
 ```python
 def __init__(self, id, action_client_binded, args)
 ``` 
-In this class there are generic functions related to logging, updating and getting feedback for all the actions in the robot. A specific implementation of the actions is implemented in classes that inherit from this base class. To implement the execution part of the action, the method `def run()` must be overloaded in the child classes.
+In this class, there are generic functions related to logging, updating, and getting feedback for all the actions in the robot. A specific implementation of the actions is implemented in classes that inherit from this base class. To implement the execution part of the action, the method `def run()` must be overloaded in the child classes.
 For example, the following code corresponds to the `run()` method of the pick_up class:
 
 ```python
@@ -200,7 +200,7 @@ The unit tests for the action_manager are located in the catkin_home/src/main_en
 5. On the second terminal, go into the catkin workspace:
 ` cd catkin_home/`
 6. Source the ros environment in the other terminal:
-`source devel/setup.bash`
+`source devel/setup. bash`
 7. Launch the ros node from action_selectors/parser.py and main_engine/src/main_engine/action_manager.py:
 `roslaunch catkin_home/src/main_engine/launch/engine_and_parser_launch.launch`
 8. ????
