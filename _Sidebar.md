@@ -8,6 +8,6 @@
 * **[Object Detection](https://github.com/RoBorregos/Robocup-Home/wiki/Object-Detection)**
 * **[Main Engine and Parser](https://github.com/RoBorregos/Robocup-Home/wiki/Main-Engine-and-Parsing-Unit)**
 * **[Robot Structure](https://github.com/RoBorregos/Robocup-Home/wiki/Robot-structure#robot-structure)**
-* **[Docs and References](https://github.com/RoBorregos/Robocup-Home/wiki/General-Docs-and-References#general-documents-and-references)**
 * **[Coding](https://github.com/RoBorregos/Robocup-Home/wiki/Coding)**
 * **[Continuous Integration](https://github.com/RoBorregos/Robocup-Home/wiki/Continuous-Integration)**
+* **[Docs and References](https://github.com/RoBorregos/Robocup-Home/wiki/General-Docs-and-References#general-documents-and-references)**
