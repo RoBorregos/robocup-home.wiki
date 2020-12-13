@@ -12,6 +12,11 @@ Navigation is still in the process of being interconnected to the main engine an
 * [ROS Serial for Arduino](http://wiki.ros.org/rosserial_arduino)
 ## Navigation diagram
 > ![Nav_Diagram](./multimedia/nav/images/nav_diagram.jpg)
+Navigation has four main modules:
+* **[Nav Action Server](./Navigation/action_server.md)**: in charge of executing different navigation actions.
+* **[Navigation Stack](http://wiki.ros.org/navigation)**: ROS packages that provide 2D navigation services.
+* **[Base Control](./Navigation/base_control.md)**: module in charge of calculating odometry and moving the robot's base.
+* **[Map Contextualizer](./Navigation/map_contextualizer.md)**: Preprocessing module for all map operations, such as goal saving, place tagging and general space characterization.
 ## Robot Setup
 ### Setting up transforms
 For frame transforms between sensor streams, base frame and odometry we use a [URDF robot model](https://github.com/RoBorregos/Robocup-Home/blob/develop/catkin_home/src/navigation/robot_description/urdf/robot_description.urdf) powered by the Robot State Publisher package.
