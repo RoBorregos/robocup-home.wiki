@@ -1,1 +1,3 @@
 # Map Contextualizer
+
+## Cognitive map
