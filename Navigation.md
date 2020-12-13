@@ -17,7 +17,7 @@ Navigation has four main modules:
 * **[Nav Action Server](https://github.com/RoBorregos/Robocup-Home/wiki/Navigation-Action-Server)**: in charge of executing different navigation actions.
 * **[Navigation Stack](http://wiki.ros.org/navigation)**: ROS packages that provide 2D navigation services.
 * **[Base Control](https://github.com/RoBorregos/Robocup-Home/wiki/Base-Control)**: module in charge of calculating odometry and moving the robot's base.
-* **[Map Contextualizer](https://github.com/RoBorregos/Robocup-Home/wiki/Map-Contextualizer)**: Preprocessing module for all map operations, such as goal saving, place tagging and general space characterization.
+* **[Map Contextualizer](https://github.com/RoBorregos/Robocup-Home/wiki/Map-Contextualizer)**: Preprocessing module that executes goal saving, place tagging and general space characterization for further navigation operations made by the action server.
 ## Robot Setup
 ### Setting up transforms
 For frame transforms between sensor streams, base frame and odometry we use a [URDF robot model](https://github.com/RoBorregos/Robocup-Home/blob/develop/catkin_home/src/navigation/robot_description/urdf/robot_description.urdf) powered by the Robot State Publisher package.
