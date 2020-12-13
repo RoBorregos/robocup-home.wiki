@@ -38,6 +38,8 @@ At the moment, we have this core transform tree implemented:
 The **Navigation Action Server** is in charge of providing the `/goal` topic, according to the action requested by the [Main Engine](https://github.com/RoBorregos/Robocup-Home/wiki/Main-Engine-and-Parsing-Unit).
 Goals are generated with the preprocessing of the map, by the **Map Contextualizer Module**.
 
+## Further improvements and implementations
+**Collision avoidance** is a problem we've attacked by increasing the inflation radius of the robot in the Nav Stack params; nevertheless, smarter choices should be made to create an automatic recovery behavior system that knows how to act accordingly.
+
 ## References/Support links
 * [RpLidar Setup and Tutorials](https://github.com/Slamtec/rplidar_ros)
-* [Actionlib tutorials](http://wiki.ros.org/actionlib/Tutorials)
