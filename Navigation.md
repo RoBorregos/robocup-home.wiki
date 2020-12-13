@@ -11,7 +11,7 @@ Navigation is still in the process of being interconnected to the main engine an
 * [Robot State Publisher](http://wiki.ros.org/robot_state_publisher)
 * [ROS Serial for Arduino](http://wiki.ros.org/rosserial_arduino)
 ## Navigation diagram
-> ![Nav_Diagram](./multimedia/nav/images/nav_diagram.jpg)
+> ![Nav_Diagram](./multimedia/nav/images/nav_diagram.png)
 
 Navigation has four main modules:
 * **[Nav Action Server](https://github.com/RoBorregos/Robocup-Home/wiki/Navigation-Action-Server)**: in charge of executing different navigation actions.
