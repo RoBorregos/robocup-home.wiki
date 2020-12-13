@@ -12,6 +12,7 @@ Navigation is still in the process of being interconnected to the main engine an
 * [ROS Serial for Arduino](http://wiki.ros.org/rosserial_arduino)
 ## Navigation diagram
 > ![Nav_Diagram](./multimedia/nav/images/nav_diagram.jpg)
+
 Navigation has four main modules:
 * **[Nav Action Server](https://github.com/RoBorregos/Robocup-Home/wiki/Navigation-Action-Server)**: in charge of executing different navigation actions.
 * **[Navigation Stack](http://wiki.ros.org/navigation)**: ROS packages that provide 2D navigation services.
@@ -23,12 +24,19 @@ For frame transforms between sensor streams, base frame and odometry we use a [U
 > ![Robot_model](./multimedia/nav/images/robot_model.png)
 ### Getting a map
 We decided to use Hector Slam's mapping package because it can provide a map accurately without the need of odometry.
-## [WIP] Navigation stack
+
+To start mapping run:
+```shell
+roslaunch nav_main launch_mapping.launch
+```
+
+## Navigation stack config
 The robot will run following the ROS [navigation stack guide](http://wiki.ros.org/navigation/Tutorials/RobotSetup).</br>
 At the moment, we have this core transform tree implemented:
 > ![Transform diagram](./multimedia/nav/images/transform_tree.jpg)
-### TODO: Goal Set
-We still have to set an intermediate node that processes the information sent from the **Navigation Action Server** and releases the `/goal` topic.
+### Goal Set
+The **Navigation Action Server** is in charge of providing the `/goal` topic, according to the action requested by the [Main Engine](https://github.com/RoBorregos/Robocup-Home/wiki/Main-Engine-and-Parsing-Unit).
+Goals are generated with the preprocessing of the map, by the **Map Contextualizer Module**.
 
 ## References/Support links
 * [RpLidar Setup and Tutorials](https://github.com/Slamtec/rplidar_ros)
