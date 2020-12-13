@@ -3,7 +3,7 @@
   * **[Requirements](https://github.com/RoBorregos/Robocup-Home/wiki/Speech-Requirements#speech-requirements)**
 * **[Navigation](https://github.com/RoBorregos/Robocup-Home/wiki/Navigation)**
   * **[Action Server](https://github.com/RoBorregos/Robocup-Home/wiki/Navigation-Action-Server#navigation-action-server)**
-  * **[Map Contextualizator](https://github.com/RoBorregos/Robocup-Home/wiki/Map-Contextualizer#map-contextualizer)**
+  * **[Map Contextualizer](https://github.com/RoBorregos/Robocup-Home/wiki/Map-Contextualizer#map-contextualizer)**
   * **[Base Control](https://github.com/RoBorregos/Robocup-Home/wiki/Base-Control#base-control)**
 * **[Computers](https://github.com/RoBorregos/Robocup-Home/wiki/Computers#computers)**
 * **[ROS](https://github.com/RoBorregos/Robocup-Home/wiki/ROS#ros)**
