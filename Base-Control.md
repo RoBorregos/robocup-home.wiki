@@ -47,9 +47,21 @@ y = y + delta_y;
 th = th + delta_th;
 ```
 ## Odometry Processing Simulation
-Model capable to simulate the robot behavior of the `base_control` module in Rviz.  
-This launch runs an extra node called encoders_simulation, simulating ticks of the encoders of the robot.
+Model capable to simulate the robot behavior of the `base_control` module in Rviz.
+
+Running:
+- Map Sever
+- Odometry calculator node.
+- Velocity commands simulation node.
+- Rviz simulation node. 
+
+> This launch runs an extra node called encoders_simulation, simulating ticks of the encoders of the robot, the rviz simulation responds according to the ticks simulation.
 ### Run
 ```shell
 roslaunch src/navigation/base_control/launch/test/odometry_rviz.launch
+```
+> This launch runs an extra node that established serial communication with the Microcontroller, the rviz simulation responds according to the robot movements.
+### Run
+```shell
+roslaunch src/navigation/base_control/launch/base_control.launch
 ```
