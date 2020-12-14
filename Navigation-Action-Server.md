@@ -108,7 +108,7 @@ Action providers have these common features:
 This is the actual action server algorithm that is being used, it receives a `string` and looks for its `PoseStamped` value in a JSON. For more details of the code visit the [navigation action code](https://github.com/RoBorregos/Robocup-Home/tree/develop/catkin_home/src/navigation/actions/scripts).
 ##
 ## Navigation Action Server
-This action sever recives an input from the main engine with the format of `flagOfAction-Attribute`, which can be of the following types:
+This action sever recives a string from the main engine with the format of `flagOfAction-Attribute`, which can be of the following types:
 | Go To | Search Object | Approach Object| Cancel Goal |
 | --- | --- | --- | --- |
 | gt\-location | so\-roomToSearch | ao\-roomToSearch | cl\-null |
