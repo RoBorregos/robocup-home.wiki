@@ -50,7 +50,7 @@ Some useful landmarks for the cognitive map to be created are:
 
 ## Further improvements and implementations
 * We are currently in the process of changing from using Tf to Tf2.
-* Automation of room identification will be a best option for map preprocessing.
+* Automation of this room identification will be a best option for map preprocessing, some alternatives like coumputer vision are contemplated to do so more efficiently.
 
 ## Resources
 For more information about how to use rviz with the navigation stack you can visit this [link](http://wiki.ros.org/navigation/Tutorials/Using%20rviz%20with%20the%20Navigation%20Stack)
