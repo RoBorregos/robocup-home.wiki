@@ -23,8 +23,8 @@ And, using other terminal, run the map tagger menu:
 ### On the terminal
 Follow the menu to create rooms; when creating a room you can create objects of interest inside.
 
-### In rviz
-When running rviz the `/map` topic and the `/move_base/global_costmap/costmap` topic will be displayed as maps to help the user visualize the reachable spots in the map according to the robot's size configuration in the _costmap_common_params.yaml_ file.
+### On rviz
+When running rviz the `/map` topic and the `/move_base/global_costmap/costmap` topic will be displayed as maps to help the user visualize the reachable spots in the map according to the robot's size configuration in the _costmap_common_params.yaml_ file (inflation layer).
 <br/>
 <br/>
 Use the _2D Nav Goal_ to place in a certain position a point in the map for the area/object of interest.
