@@ -108,10 +108,26 @@ Action providers have these common features:
 This is the actual action server algorithm that is being used, it receives a `string` and looks for its `PoseStamped` value in a JSON. For more details of the code visit the [navigation action code](https://github.com/RoBorregos/Robocup-Home/tree/develop/catkin_home/src/navigation/actions/scripts).
 ##
 ## Navigation Action Server
+This action sever recives a string from the main engine with the format of `flagOfAction-Attribute`, which can be of the following types:
+| Go To | Search Object | Approach Object| Cancel Goal |
+| --- | --- | --- | --- |
+| gt\-location | so\-roomToSearch | ao\-roomToSearch | cl\-null |
+
+The respones are handled by the action server and then it calls an instance of the action:
 ```python
-def __init__(self, name):
-        self._action_name = name
-        # Initialize Navigation Action Server
-        self._as = actionlib.SimpleActionServer(self._action_name, actionlib_tutorial.msg.navServAction, execute_cb=self.execute_cb, auto_start = False)
-        self._as.start()
+if action == "gt":
+  self.executeGoToAction(goal_given)
+
+elif action == "so":
+  self.executeSearchRoomAction(room_to_search)
+
+elif action == "ao":
+  self.executeApproachObjectAction(room_to_search)
+```
+###### To see the specified class of the three actions [click here](https://github.com/RoBorregos/RoBorregos-Navigation-Testing/tree/feature/SOandAOActions/catkin_ws/src/actions/scripts/nav_actions)
+
+After the corresponding calls have been made, the server sets the target area to approach calling an instance of the navigation stack movement node `MoveBase`
+```python
+def send_goal(self, goal_pose_given):
+  self._goal = MoveBase()
 ```

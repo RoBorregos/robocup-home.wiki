@@ -202,7 +202,7 @@ The unit tests for the action_manager are located in the catkin_home/src/main_en
 6. Source the ros environment in the other terminal:
 `source devel/setup. bash`
 7. Launch the ros node from action_selectors/parser.py and main_engine/src/main_engine/action_manager.py:
-`roslaunch catkin_home/src/main_engine/launch/engine_and_parser_launch.launch`
+`roslaunch main_engine engine_and_parser_launch.launch`
 8. ????
 9. Profit!
 ## References/Support links
