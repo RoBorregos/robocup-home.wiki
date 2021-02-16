@@ -34,7 +34,7 @@ The active room will be displayed in green, while other rooms already saved will
 ## Contextual Modeling
 
 ### Cognitive map
-Symmetric spaces play an important role in the robot’s ability for location identifying, as well as contextualization. By defining spaces and their areas the task of structuring data to spaces, as well as relating them to other elements, gives more information about the different things that can be found in that space.
+Symmetric spaces play an important role in the robot’s ability for location identifying, as well as contextualization. By defining spaces and their areas the task of structuring data to spaces, as well as relating them to other elements, more information about the different things that can be found in that space is given.
 
 ### Landmarks and objects
 Some useful landmarks for the cognitive map to be created are:
