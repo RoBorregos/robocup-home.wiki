@@ -20,42 +20,58 @@ A [Makefile](https://github.com/RoBorregos/Robocup-Home/blob/develop/Makefile) w
 
 - #### Build an image
 ```shell
+# For General Usage
 make [ros-distro].build
+# For Specific Area Usage
 make [ros-distro].build.[area]
 ```
 - #### Create Docker container
 ```shell
+# For General Usage
 make [ros-distro].create
+# For Specific Area Usage
 make [ros-distro].create.[area]
 ```
 - #### Start container
 ```shell
+# For General Usage
 make [ros-distro].up
+# For Specific Area Usage
 make [ros-distro].up.[area]
 ```
 - #### Stop container
 ```shell
+# For General Usage
 make [ros-distro].down
+# For Specific Area Usage
 make [ros-distro].down.[area]
 ```
 - #### Restart container
 ```shell
+# For General Usage
 make [ros-distro].restart
+# For Specific Area Usage
 make [ros-distro].restart.[area]
 ```
 - #### Show logs container
 ```shell
+# For General Usage
 make [ros-distro].logs
+# For Specific Area Usage
 make [ros-distro].logs.[area]
 ```
 - #### Fires up a bash session inside container
 ```shell
-make [ros-distro].shell
-make [ros-distro].shell.[area]
+# For General Usage
+ [ros-distro].shell
+# For Specific Area Usage
+ [ros-distro].shell.[area]
 ```
 - #### Remove container
 ```shell
+# For General Usage
 make [ros-distro].remove
+# For Specific Area Usage
 make [ros-distro].remove.[area]
 ```
 - #### Show a list of containers
