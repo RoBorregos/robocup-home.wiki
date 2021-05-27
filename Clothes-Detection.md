@@ -1,6 +1,8 @@
 # Train a Clothes Detection Model using YOLOv5 and Google Colab
 
-[YOLOv5](https://github.com/ultralytics/yolov5) is a model based on the YOLOv3 version of the YOLO models. The main improvements from this past model are the decrease in memory usage, in training time and overall improvement in correct detections, as well as its implementation in PyTorch.
+[YOLOv5](https://github.com/ultralytics/yolov5) is a model based on the YOLOv3 version of the YOLO family of object detection models. This family are based on the premise of obtaining all of the detections of the objects in images from the entirety of the images, in contrast of what other models do, which is dividing the images into smalles images and do separate detections in each section. The usage of the whole picture allows the model to not lose information when dividing the image into smaller sections, but it also has the disadvantage that it needs a larger processing capability for running the model, since the entire image is processed by the model.
+
+The main improvements Ultralytics did in this model in comparison from previous iterations of the model are are the decrease in memory usage, in training time and overall improvement in mAP when tested with the COCO dataset, as well as its implementation in PyTorch. One innovation Ultralytics did is the implementation of the mosaic augmentation, which is decreasing the size of the images, joining them into a mosaic of images and run the training on these mosaics. This mosaic augmentation allows the model to detect objects even when these are a lot smaller from what we can see in the original images.
 
 This model needs python 3.8 and all the dependencies in the requirements.txt installed.
 
