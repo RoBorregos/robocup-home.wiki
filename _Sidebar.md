@@ -11,7 +11,7 @@
 * **[Vision](https://github.com/RoBorregos/Robocup-Home/wiki/Vision)**
   * **[Object Detection](https://github.com/RoBorregos/Robocup-Home/wiki/Object-Detection)**
   * **[Face Recognition](https://github.com/RoBorregos/Robocup-Home/wiki/Face-Recognition)**
-  * **[Clothes Recognition](https://github.com/RoBorregos/Robocup-Home/wiki/Clothes-Detection)**
+  * **[Clothes Detection](https://github.com/RoBorregos/Robocup-Home/wiki/Clothes-Detection)**
 * **[Main Engine and Parser](https://github.com/RoBorregos/Robocup-Home/wiki/Main-Engine-and-Parsing-Unit)**
 * **[Robot Structure](https://github.com/RoBorregos/Robocup-Home/wiki/Robot-structure#robot-structure)**
 * **[Coding](https://github.com/RoBorregos/Robocup-Home/wiki/Coding)**
