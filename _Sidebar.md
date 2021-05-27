@@ -10,7 +10,7 @@
   * **[Across multiple machines](https://github.com/RoBorregos/Robocup-Home/wiki/ROS-Multiple-Machines#running-ros-across-multiple-machines)**
 * **[Vision](https://github.com/RoBorregos/Robocup-Home/wiki/Vision)**
   * **[Object Detection](https://github.com/RoBorregos/Robocup-Home/wiki/Object-Detection)**
-  * **[Face Recognition](https://github.com/RoBorregos/Robocup-Home/wiki/Object-Detection)**
+  * **[Face Recognition](https://github.com/RoBorregos/Robocup-Home/wiki/Face-Recognition)**
   * **[Clothes Recognition](https://github.com/RoBorregos/Robocup-Home/wiki/Object-Detection)**
 * **[Main Engine and Parser](https://github.com/RoBorregos/Robocup-Home/wiki/Main-Engine-and-Parsing-Unit)**
 * **[Robot Structure](https://github.com/RoBorregos/Robocup-Home/wiki/Robot-structure#robot-structure)**
