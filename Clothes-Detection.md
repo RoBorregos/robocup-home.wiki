@@ -1,4 +1,4 @@
-# Train a Clothes Recognition Model using YOLOv5 and Google Colab
+# Train a Clothes Detection Model using YOLOv5 and Google Colab
 
 [YOLOv5](https://github.com/ultralytics/yolov5) is a model based on the YOLOv3 version of the YOLO models. The main improvements from this past model are the decrease in memory usage, in training time and overall improvement in correct detections, as well as its implementation in PyTorch.
 
