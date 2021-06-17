@@ -78,3 +78,7 @@ $ python detect.py --weights yolov5s.pt --source 0  # webcam
                                                  'https://youtu.be/NUsoVlDFqZg'  # YouTube video
                                                  'rtsp://example.com/media.mp4'  # RTSP, RTMP, HTTP stream
 ```
+
+## Areas of opportunity
+
+The model as it is, with the current weights, is able to detect shirts, skirts, jeans, trousers, accessories, glasses and suits. The main improvement could be to add more clothes (t-shirts, blouses, scarfs, etc.) as well as adding a color detection model, so that it is capable of determining the color of the cloth, besides the types of cloth a person is wearing.
