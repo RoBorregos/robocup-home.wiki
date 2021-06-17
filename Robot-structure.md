@@ -41,6 +41,7 @@ We designed a base capable of moving 30 kg of load, using 45 kg * cm of torque m
 ![image](https://user-images.githubusercontent.com/47438412/122481554-8184b700-cf94-11eb-9860-2e8b9e11b097.png)
 ### Lifter
 We developed an elevator that can rotate thanks to a NEMA 17, it also has a 1610 ball screw also driven by another NEMA 17 with which we will be able to give it the necessary speed of .1m / s to have a final movement of 12 seconds. To control this elevator, we also developed a PCB where we have the stepper drivers and the logic for TOF sensor and limit switches to have feedback of the elevator movement.
+PCB of lifter: https://oshwlab.com/AnelAlvarado/driverelevador
 
 ![image](https://user-images.githubusercontent.com/47438412/122482024-68c8d100-cf95-11eb-86d7-242f5b7fe313.png)
 ![image](https://user-images.githubusercontent.com/47438412/122482053-754d2980-cf95-11eb-93f1-21d13f874d5e.png)
