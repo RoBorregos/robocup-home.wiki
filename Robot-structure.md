@@ -25,7 +25,7 @@ The arm specification is to be able to rotate and locate the gripper in the best
 ![image](https://user-images.githubusercontent.com/47438412/122482168-a9284f00-cf95-11eb-8c15-20a2bdac38bd.png)
 ![image](https://user-images.githubusercontent.com/47438412/122482174-aaf21280-cf95-11eb-9499-d298cfaf4f4d.png)
 ### Gripper
-We made the design of the gripper using three servomotors, we decided to print the structure in PLA and use TPU for the "fingers". For the latter, we were inspired by grippers from the Festo company to design internal ribs so that the "fingers" can take the shape of the object they are holding to provide better support and adaptability.
+We made the design of the gripper using three servomotors, we decided to print the structure in PLA and use TPU for the "fingers". For the latter, we were inspired by grippers from the Festo company to design internal ribs so that the "fingers" can take the shape of the object they are holding to provide better support and adaptability. In a neutral position, the gripper provides an extra degree of freedom, rotating along the axis perpendicular to the right plane of the robot. 
 
 ![image](https://user-images.githubusercontent.com/47438412/122480789-20101880-cf93-11eb-899e-c1aa5a5b8461.png)
 ![image](https://user-images.githubusercontent.com/47438412/122480782-1be3fb00-cf93-11eb-8478-84eb136f797b.png)
