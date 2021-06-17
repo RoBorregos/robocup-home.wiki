@@ -14,7 +14,7 @@ All the development is done for Ubuntu Linux 18 using the [ROS](https://www.ros.
 * [Object Detection](https://github.com/RoBorregos/Robocup-Home/wiki/Object-Detection)
 * [Docs and References](https://github.com/RoBorregos/Robocup-Home/wiki/General-Docs-and-References#general-documents-and-references)
 * [Coding](https://github.com/RoBorregos/Robocup-Home/wiki/Coding)
-* [Robot Structure](https://github.com/RoBorregos/Robocup-Home/wiki/Robot-structure#robot-structure)
+* [Hardware](https://github.com/RoBorregos/Robocup-Home/wiki/Robot-structure#robot-structure)
 
 ## Follow us
 For more, don't forget to follow us in our social media and website:
