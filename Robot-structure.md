@@ -34,6 +34,9 @@ We made the design of the gripper using three servomotors, we decided to print t
 ### Base
 We designed a base capable of moving 30 kg of load, using 45 kg * cm of torque motors, omnidirectional tires, and a 12v 18 ah battery, we also designed a cover that will be manufactured with fiberglass to provide a better appearance. Finally, we designed two PCBs, the first one to regulate the necessary voltages for all the robot components, which includes protection for short circuits and high current demand. The second PCB was to control the motors and sensors of the base.
 
+PCB of power: https://oshwlab.com/a00825779/home-base
+PCB of base: -----
+
 ![image](https://user-images.githubusercontent.com/47438412/122481521-76ca2200-cf94-11eb-9656-dbb6375be66e.png)
 ![image](https://user-images.githubusercontent.com/47438412/122481533-792c7c00-cf94-11eb-85e1-58e70802873f.png)
 ![image](https://user-images.githubusercontent.com/47438412/122481538-7b8ed600-cf94-11eb-8d77-d541690a5fe0.png)
@@ -41,6 +44,7 @@ We designed a base capable of moving 30 kg of load, using 45 kg * cm of torque m
 ![image](https://user-images.githubusercontent.com/47438412/122481554-8184b700-cf94-11eb-9860-2e8b9e11b097.png)
 ### Lifter
 We developed an elevator that can rotate thanks to a NEMA 17, it also has a 1610 ball screw also driven by another NEMA 17 with which we will be able to give it the necessary speed of .1m / s to have a final movement of 12 seconds. To control this elevator, we also developed a PCB where we have the stepper drivers and the logic for TOF sensor and limit switches to have feedback of the elevator movement.
+
 PCB of lifter: https://oshwlab.com/AnelAlvarado/driverelevador
 
 ![image](https://user-images.githubusercontent.com/47438412/122482024-68c8d100-cf95-11eb-86d7-242f5b7fe313.png)
@@ -48,6 +52,7 @@ PCB of lifter: https://oshwlab.com/AnelAlvarado/driverelevador
 ![image](https://user-images.githubusercontent.com/47438412/122482058-77af8380-cf95-11eb-8647-a21b3eed59aa.png)
 ### Arm:
 We were able to cover all the requirements of the arm using three NEMA 17 stepper motors. We also built a PCB to control these motors and the gripper servo motors, as well as some sensors to receive feedback from the movement of the arm and the gripper.
+
 PCB of arm: https://oshwlab.com/a00831510/brazo_control_Home
 
 ![image](https://user-images.githubusercontent.com/47438412/122482183-b0e7f380-cf95-11eb-9d2d-6e9d2315a28f.png)
