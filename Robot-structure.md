@@ -35,6 +35,7 @@ We made the design of the gripper using three servomotors, we decided to print t
 We designed a base capable of moving 30 kg of load, using 45 kg * cm of torque motors, omnidirectional tires, and a 12v 18 ah battery, we also designed a cover that will be manufactured with fiberglass to provide a better appearance. Finally, we designed two PCBs, the first one to regulate the necessary voltages for all the robot components, which includes protection for short circuits and high current demand. The second PCB was to control the motors and sensors of the base.
 
 PCB of power: https://oshwlab.com/a00825779/home-base
+
 PCB of base: -----
 
 ![image](https://user-images.githubusercontent.com/47438412/122481521-76ca2200-cf94-11eb-9656-dbb6375be66e.png)
