@@ -11,6 +11,21 @@ The user will use rviz and the terminal to define the area of rooms and objects 
 * **map_tagger_display**: displays all map context transforms with a marker array.
 Creating a resulting JSON which will be read later by the [Nav Action Server](https://github.com/RoBorregos/Robocup-Home/wiki/Navigation-Action-Server#navigation-action-server)
 
+## Prerequisites
+To contextualize a map you must first have one.
+
+Create an occupancy grid running:
+
+`roslaunch nav_main launch_mapping.launch`
+
+Start mapping the environment by moving the robot.
+
+Then, to convert the /map to a physical map, simply run:
+
+`rosrun map_server map_saver -f "map1"`
+
+And save the generaget .gpm and .yaml files on _src/navigation/nav_main/maps/_ folder.
+
 ## How to run and use
 To run the map tagger one must simply run:
 
