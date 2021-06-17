@@ -47,6 +47,7 @@ We developed an elevator that can rotate thanks to a NEMA 17, it also has a 1610
 ![image](https://user-images.githubusercontent.com/47438412/122482058-77af8380-cf95-11eb-8647-a21b3eed59aa.png)
 ### Arm:
 We were able to cover all the requirements of the arm using three NEMA 17 stepper motors. We also built a PCB to control these motors and the gripper servo motors, as well as some sensors to receive feedback from the movement of the arm and the gripper.
+PCB of arm: https://oshwlab.com/a00831510/brazo_control_Home
 
 ![image](https://user-images.githubusercontent.com/47438412/122482183-b0e7f380-cf95-11eb-9d2d-6e9d2315a28f.png)
 ![image](https://user-images.githubusercontent.com/47438412/122482193-b2b1b700-cf95-11eb-8f20-eabbd3f2c0c8.png)
