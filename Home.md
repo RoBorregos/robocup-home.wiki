@@ -6,6 +6,7 @@ All the development is done for Ubuntu Linux 18 using the [ROS](https://www.ros.
 * [Speech requirements](https://github.com/RoBorregos/Robocup-Home/wiki/Speech-Requirements#speech-requirements)
 
 ## Wiki Pages
+* [System Architecture](https://github.com/RoBorregos/robocup-home/wiki/System-architecture)
 * [Speech](https://github.com/RoBorregos/Robocup-Home/wiki/Speech#speech)
 * [Computers](https://github.com/RoBorregos/Robocup-Home/wiki/Computers#computers)
 * [ROS](https://github.com/RoBorregos/Robocup-Home/wiki/ROS#ros)
