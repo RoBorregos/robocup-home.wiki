@@ -36,7 +36,7 @@ We designed a base capable of moving 30 kg of load, using 45 kg * cm of torque m
 
 PCB of power: https://oshwlab.com/a00825779/home-base
 
-PCB of base: -----
+PCB of base: https://oshwlab.com/joseacisnerosm1/homebase-atmega2560
 
 ![image](https://user-images.githubusercontent.com/47438412/122481521-76ca2200-cf94-11eb-9656-dbb6375be66e.png)
 ![image](https://user-images.githubusercontent.com/47438412/122481533-792c7c00-cf94-11eb-85e1-58e70802873f.png)
