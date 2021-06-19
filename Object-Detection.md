@@ -128,3 +128,50 @@ IMAGE_NAME = 'test_images/IMG_0681.jpg'
 Run the shell, you should see the image with the objects detected:
 
 ![test_model](https://github.com/RoBorregos/Robocup-Home/blob/develop/object_detection/images/readme_images/test_model.png)
+
+# Download the new TF2 Model
+In order to use the pre-trained object detection model, please make sure to follow the next [release forms](https://github.com/RoBorregos/robocup-home/releases/tag/v2.0)
+
+# Using the Object Detection Python Scripts
+Some useful scripts have been written under ![object_detection/scripts](https://github.com/RoBorregos/robocup-home/tree/noetic/TMR2021/object_detection/scripts) to handle different type of output detections.
+
+In order to run the scripts just run the following command in the shell with the desired script:
+```bash
+python scripts/object_detection_image.py
+```
+Most of the python scripts have been optimized to be run from any directory within robocup-home:
+
+```python
+base_directory = 'object_detection'
+path_to_file = os.path.abspath(__file__) # get absolute path to current working file
+index_of_base_directory = path_to_file.find(base_directory)
+WORKING_DIR = path_to_file[0:index_of_base_directory + len(base_directory)]
+```
+
+The model and label_map files are relative to the file been run and the working directory:
+```python
+MODEL_NAME = 'saved_model'
+CWD_PATH = os.path.join(WORKING_DIR, 'models', 'model_tf2')
+PATH_TO_SAVED_MODEL = os.path.join(CWD_PATH, MODEL_NAME)
+PATH_TO_LABELS = os.path.join(CWD_PATH,'label_map.pbtxt')
+```
+
+## Detection with live video
+[video_detection.py](https://github.com/RoBorregos/robocup-home/blob/noetic/TMR2021/object_detection/scripts/video_detection.py) is a script dedicated to perform object_detection from live feed from either a pc webcam or the Intel D435i:
+
+```python
+# load model from get_object_and_coordinates
+run_inferance_on_image = load_model()
+
+if use_intelRS_camera == True:
+  pipeline = create_intelrs_pipeline()
+  run_inference_with_intel_camera(run_inferance_on_image, pipeline, show_video)
+else:
+  cap = cv2.VideoCapture(0)
+  run_inference_with_pc_camera(run_inferance_on_image, cap, show_video)
+```
+
+In order to decide which device is going to be used, the `-i` flag is needed to choose if the Intel Camera will be used and the `-s` flag to enable streaming of the video to see the live detections:
+```bash
+python scripts/video_detection.py -i True -s False
+```
