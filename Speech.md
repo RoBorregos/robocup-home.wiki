@@ -59,10 +59,12 @@ Check [this wiki page](https://github.com/RoBorregos/Robocup-Home/wiki/Speech-Re
 
 # Conversation
 Inside RASA Folder
+
 1-. Train and Create model.
 ```bash
 sudo make rasa.train
 ```
+
 2-. Start action server.
 ```bash
 sudo make rasa.run
