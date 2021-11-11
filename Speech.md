@@ -55,3 +55,15 @@ Check [this wiki page](https://github.com/RoBorregos/Robocup-Home/wiki/Speech-Re
 
 ## Documents
 * A review of the speech-related technologies we have used and use [here](https://docs.google.com/document/d/e/2PACX-1vRK65RH9Fs-2zWzggWJzXKEDN0QfSXC9-ORRLN-8DTEVedc2VYEYrcf5gd55K7siCwB_qCtXdFiyvFD/pub).
+
+
+# Conversation
+Inside RASA Folder
+1-. Train and Create model.
+```bash
+sudo make rasa.train
+```
+2-. Start action server.
+```bash
+sudo make rasa.run
+```
