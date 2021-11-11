@@ -60,12 +60,23 @@ Check [this wiki page](https://github.com/RoBorregos/Robocup-Home/wiki/Speech-Re
 # Conversation
 Inside RASA Folder
 
-1-. Train and Create model.
+1-. Setup Environment.
+```bash
+virtualenv -p python3 venv
+sudo make install
+```
+
+2-. Train and Create model.
 ```bash
 sudo make rasa.train
 ```
 
-2-. Start action server.
+3-. Start action server, interact through shell.
+```bash
+sudo make rasa.develop.run
+```
+
+4-. Start action server, interact though API.
 ```bash
 sudo make rasa.run
 ```
