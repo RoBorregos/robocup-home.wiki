@@ -1,86 +1,96 @@
-# Docker: Usage
+# Docker
 
-## Installation Requirements
-**Docker**
-* Install docker engine according to your operating system.
+## Requirements
 
-  [Docker Engine](https://docs.docker.com/engine/install/)
+* Ubuntu System
+* Docker
+    * Follow up the tutorial:
+    https://docs.docker.com/engine/install/ubuntu/
+* Nvidia Support Installation (Optional, Rviz & Gazebo could also run with Intel Integrated Graphics Card):
+    ```bash
+    distribution=$(. /etc/os-release;echo $ID$VERSION_ID)    && curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | sudo apt-key add -    && curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | sudo tee /etc/apt/sources.list.d/nvidia-docker.list
+    sudo apt-get update
+    sudo apt-get install -y nvidia-docker2
+    sudo systemctl restart docker
+    ```
+    [Reference](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/install-guide.html#docker)
+
+* Github Repository
 
 ## Dockerfiles
 All dockerfiles are under the folder docker/[ros-distro]. There is a Dockerfile per area and a general one with just the ros-distro installation.
 
 Areas currently supporting Docker Usage:
 - Speech
-- Speech using GPU
+- Object Detection
 - Base Control using Rviz
-- Base Control using Rviz with GPU
 
 ## How to run?
 A [Makefile](https://github.com/RoBorregos/Robocup-Home/blob/develop/Makefile) was created with all the necessary docker commands:
 
-- #### Build an image
-```shell
-# For General Usage
-make [ros-distro].build
-# For Specific Area Usage
-make [ros-distro].build.[area]
+## Setup
+Build Docker Image and create Docker Container.
+
+1-.
+```bash
+    sudo make noetic.build
 ```
-- #### Create Docker container
-```shell
-# For General Usage
-make [ros-distro].create
-# For Specific Area Usage
-make [ros-distro].create.[area]
+
+2-.
+* Create with Nvidia Support
+```bash
+    sudo make noetic.nvidia.create
 ```
-- #### Start container
-```shell
-# For General Usage
-make [ros-distro].up
-# For Specific Area Usage
-make [ros-distro].up.[area]
+
+* Or create with Intel Support (When there's not nvidia GPU)
+```bash
+    sudo make noetic.intel.create
 ```
-- #### Stop container
-```shell
-# For General Usage
-make [ros-distro].down
-# For Specific Area Usage
-make [ros-distro].down.[area]
+
+* Or create without any gpu (Rviz & Gazebo will not work)
+```bash
+    sudo make noetic.create
 ```
-- #### Restart container
-```shell
-# For General Usage
-make [ros-distro].restart
-# For Specific Area Usage
-make [ros-distro].restart.[area]
+
+If you get something like this when running step 2 commands
+```bash
+make: execvp: ./docker/run_scripts/run.bash: Permission denied
+make: *** [Makefile:14: noetic.nvidia.create] Error 127
 ```
-- #### Show logs container
-```shell
-# For General Usage
-make [ros-distro].logs
-# For Specific Area Usage
-make [ros-distro].logs.[area]
+Try running the following command 
+```bash
+chmod +x ./docker/run_scripts/*
 ```
-- #### Fires up a bash session inside container
-```shell
-# For General Usage
- [ros-distro].shell
-# For Specific Area Usage
- [ros-distro].shell.[area]
+
+## Run
+1-.
+* Run container
+```bash
+    sudo make noetic.up
+    sudo make noetic.shell
 ```
-- #### Remove container
-```shell
-# For General Usage
-make [ros-distro].remove
-# For Specific Area Usage
-make [ros-distro].remove.[area]
+
+## Stop
+
+* Stop container
+```bash
+    sudo make noetic.down
 ```
-- #### Show a list of containers
-```shell
-make list
+
+## Helpful Commands
+Once running, inside the container run terminator to use several terminals.
+```bash
+    terminator -u
 ```
-- #### Show a list of running containers
-```shell
-make listUp
+
+Show a list of all existing containers.
+```bash
+    sudo make list
+```
+
+Show a list of all running containers.
+```bash
+    sudo make listUp
 ```
 
 ** For further reference to the commands per area, open the [Makefile](https://github.com/RoBorregos/Robocup-Home/blob/develop/Makefile) that is at the root.
