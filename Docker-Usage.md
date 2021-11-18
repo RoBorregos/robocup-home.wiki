@@ -39,12 +39,12 @@ Build Docker Image and create Docker Container.
 2-.
 * Create with Nvidia Support
 ```bash
-    sudo make noetic.nvidia.create
+    sudo make noetic.create.nvidia
 ```
 
 * Or create with Intel Support (When there's not nvidia GPU)
 ```bash
-    sudo make noetic.intel.create
+    sudo make noetic.create.intel
 ```
 
 * Or create without any gpu (Rviz & Gazebo will not work)
